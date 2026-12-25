@@ -44,7 +44,7 @@ jobs:
         run: |
           set -euo pipefail
           gh release download "$DRAFT" -p 'colia-worker-*.tar.gz'
-          printf '%s  colia-worker-amd64.tar.gz\n%s  colia-worker-arm64.tar.gz\n' "$AMD64" "$ARM64" | sha256sum -c -
+          printf '%s  colia-worker-amd64.tar.gz\n%s  colia-worker-arm64.tar.gz\n' "$AMD64" "$ARM64" | sha256sum -c --strict -
       - name: Publish
         run: |
           set -euo pipefail
