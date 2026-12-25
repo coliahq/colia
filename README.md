@@ -27,8 +27,6 @@ It works with **Claude Code**, **Codex**, **agy**, **pi** and **Muse**, on the s
 2. Open it and drag **Colia** into **Applications**.
 3. Open Colia.
 
-The files ending in `-dev` hold the same app with a daemon built for debugging: larger and slower, with more to say when something breaks. Take one only if we ask you to.
-
 This preview is not yet signed with an Apple Developer ID, so macOS stops it on the first launch. Open **System Settings → Privacy & Security**, scroll down to the line about Colia and click **Open Anyway**. You do this once.
 
 ### What you need
